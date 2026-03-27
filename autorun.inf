@@ -1,0 +1,5 @@
+[autorun]
+label=Secure Storage Pro
+icon=SecureStorage.ico,0
+action=Run Secure Storage Pro
+shellexecute=start.bat
